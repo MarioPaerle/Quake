@@ -15,6 +15,7 @@ fi
 
 good=0 bad=0 absent=0
 while read -r want name; do
+    case $want in '#'*|'') continue ;; esac    # comment lines
     if [ ! -e "$dir/$name" ]; then
         echo "not there  $name"; absent=$((absent + 1)); continue
     fi
