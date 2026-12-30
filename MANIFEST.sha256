@@ -20,6 +20,10 @@ b907e8c73d51bea67248d9f1db36b1da893bb2e2b6093825fe9d299d39344166  reach-v1.adden
 d0631a4fba26ffd557d4437ba6fbe45bbad4d93f37582c32c825df753d1c3fec  reach-v1.past-data
 # Deadly earthquakes: sources and licences
 178c0fa428c0e79e770af6217c1298fe7459c445c4f885c0f2bcbb2ab727c6ee  reach-v1.sources
+# Deadly earthquakes: sixth addendum
+e365c817fd5b3fa4be91ff9ce8ae104c8108b6c6d296226c60e7f9566cd7e771  reach-v1.addendum-6
+# Deadly earthquakes: formulas of the program in words, named in the sixth addendum
+7cdd961315d3eaa2fef9036398a156e95695e447cdac2c1c5d6595f6b1e9e743  reach-v1.formulas
 # Ocean faults: a list with the SHA-256 of 37 files
 e80988d19f303ed35b6d3baf4f203f8158df457ee4c2cbe5bf4401a0ffb9d05e  ocean-v1.list
 # Ocean faults: the page with the rules; also in the list
@@ -32,6 +36,10 @@ a0a13126dd9f3c1b9581dfc503c1bc1f89349d2905c8cef79ad5d53b55c3880d  ocean-v1.adden
 de2476354e249890b7e027b775578b201d26e5cd7507ffe1bac30136020dc3dd  ocean-v1.addendum-3
 # Ocean faults: program of the third addendum
 70d49744aab71de1aa15db0e1bcf5b00e525543bf575a8950cddb2f5e78bc71a  ocean-v1.one-fault
+# Ocean faults: fourth addendum
+854871c6fe1d69d9eb01939d744a3e604403a1ccc40dae4e6805401fde131fda  ocean-v1.addendum-4
+# Ocean faults: formulas of the laws, named in the fourth addendum
+6d696c4fbc877d9b2949e53cd738fad1fd757dfafd2bcf226ccbfb66415008e6  ocean-v1.formulas
 # Early repeats: a list with the SHA-256 of 22 files; this list is published in full
 4d997d7baf7d114c5ed37bf4a41419f4e6be8e70dff43a42bff39e3fdaf0a4f9  repeats-v1.list
 # Early repeats: the page with the rules; also in the list
@@ -40,6 +48,12 @@ e93fd12b8819a76ab3ae47a2c0875896ebf1a71d871c32b2b80637d4ca2a328e  repeats-v1.pag
 d62ab3b522b0ccfad31ee17de0200d8ffa425e46ba18a6c36eecdd5173ea0969  repeats-v1.addendum-1
 # Early repeats: second addendum
 d776c43badc2279fe76585d494b0d2afc780545f037ae7d1e04f98200fdb5fef  repeats-v1.addendum-2
+# Early repeats: third addendum; it contains the SHA-256 of 2 files
+f6bb2f66ad9ae13f6e052b57bb0b34a2ba78042b20ed2910aa6f68eaa9647e76  repeats-v1.addendum-3
+# Early repeats: formulas named in the third addendum
+ec589f25925cfa98cdc613cdf5459ffc45e7691edbfc55fe57d1f8f2d41d985b  repeats-v1.formulas
+# Early repeats: program of the third addendum: are the downloaded files read as printed?
+b5f12264870931af0d1de5fabd1aed74daa13c3f1743b22e56fd29a51a8e4e73  repeats-v1.check-reading
 # Official probabilities: a list with the SHA-256 of 37 files
 837331a6be1a370309f67b7941e4b3d11817be610a898c35f27c5cf86cb5ccaa  official-v1.list
 # Official probabilities: the page with the rules; also in the list
@@ -52,6 +66,14 @@ bd639b071162a18ed66e851ff27c4c05e3afbb04657a72de4f9609ff46d887ad  official-v1.pa
 de322e1730da85421c9066fe6c5cf7dd49417ac93f808bada2bb00535c263882  official-v1.drawings
 # Official probabilities: program that prints the numbers of the second addendum
 cfed27a922c3e2c39de53869ac09966a1a3aa2e6f87ed54b29c636f6f6c1aa0a  official-v1.numbers
+# Official probabilities: third addendum; it contains the SHA-256 of 3 files
+cb2190925b70e8c2679ca91074e028ecc3c1ddd13b916676045db095e9cd60ea  official-v1.addendum-3
+# Official probabilities: text of the third addendum: what the scoring program calculates
+554e79e448f2bc8b6e7d65757d584216c1ae50bd7f96ca46d815dc4964bbcf0e  official-v1.formulas
+# Official probabilities: table of the third addendum: the chances of every zone at the three looks
+706836bbe2d7b4f7d98217a4bcd61ac34f16c8dc40add6bfd3fe12db2d51d53a  official-v1.chances
+# Official probabilities: examples of the third addendum: invented outcomes and what the scoring program prints
+5cf08aed7043fa25b9240fa80ee879a8cc3ca797e3db1e805fdfb6c4835853b4  official-v1.examples
 # Published probabilities, several countries: a list with the SHA-256 of 44 files
 4dd3f6ff05914f654efd2b4742889eb3ecf3d33583354fd9b9a621015321a0c3  world-v1.list
 # Published probabilities, several countries: the page with the rules; also in the list
@@ -64,6 +86,12 @@ e4a1dadcff3bb1d997f65b31c36809d5f1f4290f1b26c940055c12ec50aaab2a  world-v1.adden
 f0cbd3d3989127c2ad9c654c52c20d0af62b16745ccd7f656dc86428d8b9b539  world-v1.fault-lines
 # Published probabilities, several countries: program of the second addendum
 8474cf17b66602d3618011a1fc469cb1340b55dc7d7311eb9efe92bdea3ce4b8  world-v1.simple-rule
+# Published probabilities, several countries: third addendum (its title says Addendum 4); it contains the SHA-256 of 2 files
+9e63cf2de309111a1b95848de010babf7e5ff4de1e8e56eb9c8ff86f4e074cca  world-v1.addendum-3
+# Published probabilities, several countries: text of the third addendum: what the scoring program calculates
+734e70704b64ab17ffb16ba629b89f86be825a9ff9ff2d42fbe2f6713e266a1e  world-v1.formulas
+# Published probabilities, several countries: examples of the third addendum: invented outcomes and what the scoring program prints
+ea137d92e2d3d2a8eb441f5921f9a47da7449b96b356ef5939b12aef08731a85  world-v1.examples
 # Slow slip: the page with the rules; it contains the SHA-256 of 10 files
 49a0e9422478bb7c284cec806f999b0d85c8e11b8903c28480164e23d297c6a8  slowslip-v1.page
 # Slow slip: first addendum (other texts call it addendum 6)
@@ -74,6 +102,10 @@ f0cbd3d3989127c2ad9c654c52c20d0af62b16745ccd7f656dc86428d8b9b539  world-v1.fault
 c9b5e55b15df12fa570d4e852525892ff93902218a8146194d298e727807b775  slowslip-v1.final-reading
 # Slow slip: stored trial run of the year 2023, to check the programs
 c68d1b2c5f06f799a9d7ba91c75b4f7a0b8c755e081cf1af04278c85e1b9d686  slowslip-v1.example
+# Slow slip: third addendum (its title says Addendum 8)
+429cef12fc77d536ecd0e0ccf8022b6ecc65e72aed84e52a32cfbd9449b76e19  slowslip-v1.addendum-3
+# Slow slip: table of the third addendum: tremor counts per day and patch up to 28 December 2026, to check later downloads
+16a0b54c0cbf83fd8d7a438eaf5ac227d2b24046a0966882a8c3c52f0c2524b4  slowslip-v1.daily-counts
 # Slow slip: weekly file of 2026-12-25
 6bb6c265ff7f8618e61c76c0a10efbb5fc3f5f98c7cd5dc1c370118e6e8a2a2f  forecast_2026-12-25.json
 # Slow slip: weekly file of 2026-12-29
